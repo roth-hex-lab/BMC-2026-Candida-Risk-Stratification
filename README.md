@@ -11,7 +11,7 @@ Jürgen Held, and Daniel Roth.
 This project investigates a machine learning-based approach to
 candidemia risk stratification in intensive care units (ICUs)
 using routinely collected clinical data. The approach aims to
-support diagnostic triage rather than provide a standalone
+support diagnostic triage rather than provide a standalone 
 diagnostic tool.
 
 ## Repository Status
